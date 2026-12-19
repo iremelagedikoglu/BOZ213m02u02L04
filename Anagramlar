@@ -1,0 +1,16 @@
+str_1 = input("Enter the first string: ")
+str_2 = input("Enter the second string: ")
+
+strx_1 = list(str_1.replace(" ", "").upper())
+strx_2 = list(str_2.replace(" ", "").upper())
+
+strx_1.sort()
+strx_2.sort()
+
+strx_1 = "".join(strx_1)
+strx_2 = "".join(strx_2)
+
+if len(strx_1) > 0 and strx_1 == strx_2:
+    print("Anagram")
+else:
+    print("Anagram değil...")
